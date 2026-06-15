@@ -1,0 +1,49 @@
+@AccessControl.authorizationCheck: #NOT_REQUIRED
+@EndUserText.label: 'Dynamic Report Request'
+
+@Search.searchable: true
+
+@UI.headerInfo: {
+  typeName: 'Report Request',
+  typeNamePlural: 'Report Requests',
+  title: {
+    value: 'report_name'
+  }
+}
+
+define root view entity ZI_DYN_RPT_REQ
+  as select from zdyn_rpt_req
+{
+
+  @UI.lineItem: [{ position: 10 }]
+  @UI.identification: [{ position: 10 }]
+  @EndUserText.label: 'Request ID'
+  key request_id,
+
+  @UI.lineItem: [{ position: 20 }]
+  @UI.identification: [{ position: 20 }]
+  @Search.defaultSearchElement: true
+  @EndUserText.label: 'Report Name'
+  report_name,
+
+  @UI.lineItem: [{ position: 30 }]
+  @EndUserText.label: 'Table Name'
+  table_name,
+
+  @UI.lineItem: [{ position: 40 }]
+  @EndUserText.label: 'Selected Fields'
+  selected_fields,
+
+  @UI.lineItem: [{ position: 50 }]
+  @EndUserText.label: 'Created By'
+  created_by,
+
+  @UI.lineItem: [{ position: 60 }]
+  @EndUserText.label: 'Created On'
+  created_on,
+
+  @UI.lineItem: [{ position: 70 }]
+  @EndUserText.label: 'Status'
+  status
+
+}

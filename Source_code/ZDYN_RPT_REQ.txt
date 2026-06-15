@@ -1,0 +1,17 @@
+@EndUserText.label : 'Dynamic Report Request'
+@AbapCatalog.enhancement.category : #NOT_EXTENSIBLE
+@AbapCatalog.tableCategory : #TRANSPARENT
+@AbapCatalog.deliveryClass : #A
+@AbapCatalog.dataMaintenance : #RESTRICTED
+define table zdyn_rpt_req {
+
+  key client      : abap.clnt not null;
+  key request_id  : abap.char(10) not null;
+  report_name     : abap.char(50);
+  table_name      : abap.char(30);
+  selected_fields : abap.char(255);
+  created_by      : abap.char(20);
+  created_on      : abap.dats;
+  status          : abap.char(15);
+
+}

@@ -1,0 +1,29 @@
+@AccessControl.authorizationCheck: #NOT_REQUIRED
+@EndUserText.label: 'Dynamic Report Execution Log'
+
+@Search.searchable: true
+
+define root view entity ZI_DYN_RPT_LOG
+  as select from zdyn_rpt_log
+{
+
+  @EndUserText.label: 'Log ID'
+  key log_id,
+
+  @EndUserText.label: 'Request ID'
+  request_id,
+
+  @EndUserText.label: 'Report Name'
+  @Search.defaultSearchElement: true
+  report_name,
+
+  @EndUserText.label: 'Executed By'
+  executed_by,
+
+  @EndUserText.label: 'Execution Date'
+  execution_date,
+
+  @EndUserText.label: 'Status'
+  execution_status
+
+}

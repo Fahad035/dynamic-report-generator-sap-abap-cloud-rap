@@ -1,0 +1,28 @@
+managed implementation in class zbp_i_dyn_rpt_req unique;
+
+define behavior for ZI_DYN_RPT_REQ
+persistent table zdyn_rpt_req
+lock master
+authorization master ( instance )
+{
+
+  create;
+  update;
+  delete;
+
+}
+
+
+managed implementation in class zbp_i_dyn_rpt_req unique;
+
+define behavior for ZI_DYN_RPT_REQ
+persistent table zdyn_rpt_req
+lock master
+authorization master ( instance )
+{
+
+  create;
+  update;
+  delete;
+
+}

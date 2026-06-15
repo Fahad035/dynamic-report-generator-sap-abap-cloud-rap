@@ -1,0 +1,5 @@
+@EndUserText.label: 'Dynamic Report Service'
+define service ZUI_DYN_RPT {
+  expose ZI_DYN_RPT_REQ as ReportRequest;
+  expose ZI_DYN_RPT_LOG as ReportLog;
+}

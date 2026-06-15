@@ -1,0 +1,16 @@
+@EndUserText.label : 'Dynamic Report Execution Log'
+@AbapCatalog.enhancement.category : #NOT_EXTENSIBLE
+@AbapCatalog.tableCategory : #TRANSPARENT
+@AbapCatalog.deliveryClass : #A
+@AbapCatalog.dataMaintenance : #RESTRICTED
+define table zdyn_rpt_log {
+
+  key client       : abap.clnt not null;
+  key log_id       : abap.char(10) not null;
+  request_id       : abap.char(10);
+  report_name      : abap.char(50);
+  executed_by      : abap.char(20);
+  execution_date   : abap.dats;
+  execution_status : abap.char(15);
+
+}
